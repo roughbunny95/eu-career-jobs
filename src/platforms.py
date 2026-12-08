@@ -149,6 +149,8 @@ def _job(board: Board, **fields: object) -> dict:
         "descriptionText": None,
     }
     record.update(fields)
+    if not record["companyName"]:
+        record["companyName"] = board.slug if board.platform != "teamtailor" or not board.host else board.host
     record["jobId"] = clean(record["jobId"])
     record["descriptionText"] = scrub_contacts(record["descriptionText"])
     record["locations"] = [loc for loc in dict.fromkeys(record["locations"] or []) if loc]
