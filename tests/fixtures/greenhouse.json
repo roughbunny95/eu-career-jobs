@@ -1,0 +1,73 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6509478002,
+   "location": {
+    "name": "Remote, Canada; Remote, United States"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8771512002,
+   "updated_at": "2026-11-20T11:49:04-05:00",
+   "requisition_id": "6918",
+   "title": "Backend Engineer, GitLab Orbit",
+   "company_name": "GitLab",
+   "first_published": "2026-10-23T18:47:07-04:00",
+   "language": "en",
+   "application_deadline": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": 6592243002,
+   "location": {
+    "name": "Remote, United Kingdom"
+   },
+   "metadata": [
+    {
+     "id": 4595831002,
+     "name": "Quota Coverage Type",
+     "value": "n/a",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 8962191002,
+   "updated_at": "2026-12-01T04:33:59-05:00",
+   "requisition_id": "7489",
+   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+   "company_name": "GitLab",
+   "first_published": "2026-12-01T04:32:27-05:00",
+   "language": "en",
+   "application_deadline": null
+  }
+ ],
+ "meta": {
+  "total": 229
+ }
+}

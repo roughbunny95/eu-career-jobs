@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Jobs",
+      "transformation": {
+        "fields": ["companyName", "title", "location", "workplaceType", "employmentType", "postedAt", "platform", "url"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "companyName": { "label": "Company" },
+          "title": { "label": "Job title" },
+          "location": { "label": "Location" },
+          "workplaceType": { "label": "Workplace" },
+          "employmentType": { "label": "Type" },
+          "postedAt": { "label": "Posted", "format": "date" },
+          "platform": { "label": "Platform" },
+          "url": { "label": "Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

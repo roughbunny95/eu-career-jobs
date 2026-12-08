@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-career-site-jobs",
+  "title": "Career Site Jobs: Personio, Teamtailor, Greenhouse, Lever, Ashby, Workable, SmartRecruiters",
+  "description": "Paste company careers pages from 7 hiring platforms and get every open job in one clean schema. Auto-detects the platform, reads only official public job feeds, can return only new jobs since the last run, and strips recruiter contact data.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": { "templateId": "python-start" },
+  "input": "./input_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

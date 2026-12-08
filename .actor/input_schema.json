@@ -1,0 +1,74 @@
+{
+  "title": "Career Site Jobs input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "companies": {
+      "title": "Careers pages",
+      "type": "array",
+      "description": "One per line. Paste a careers page URL (for example https://acme.jobs.personio.de, https://jobs.lever.co/acme, https://apply.workable.com/acme, https://acme.teamtailor.com or a Teamtailor custom domain), or write platform:company (greenhouse:stripe). Supported: Personio, Teamtailor, Greenhouse, Lever, Ashby, Workable, SmartRecruiters.",
+      "editor": "stringList",
+      "prefill": ["https://jobs.lever.co/leverdemo", "https://apply.workable.com/hirefellows/"]
+    },
+    "includeDescription": {
+      "title": "Include job descriptions",
+      "type": "boolean",
+      "description": "Adds the full description as plain text. Turn off for faster, lighter runs.",
+      "default": true
+    },
+    "keywords": {
+      "title": "Title must contain (any of)",
+      "type": "array",
+      "description": "Keep only jobs whose title contains at least one of these words. Leave empty for all jobs.",
+      "editor": "stringList"
+    },
+    "excludeKeywords": {
+      "title": "Title must not contain",
+      "type": "array",
+      "description": "Drop jobs whose title contains any of these words, for example intern or senior.",
+      "editor": "stringList"
+    },
+    "locations": {
+      "title": "Location contains (any of)",
+      "type": "array",
+      "description": "Keep only jobs whose location or country contains one of these words, for example Italy, Milan, Germany, Remote.",
+      "editor": "stringList"
+    },
+    "remoteOnly": {
+      "title": "Remote jobs only",
+      "type": "boolean",
+      "description": "Keep only jobs the platform marks as remote.",
+      "default": false
+    },
+    "onlyNewJobs": {
+      "title": "Only jobs not seen in earlier runs",
+      "type": "boolean",
+      "description": "Turn on for monitoring: each run returns only jobs that were not returned by earlier runs with the same monitor name. The first run returns everything.",
+      "default": false
+    },
+    "monitorName": {
+      "title": "Monitor name",
+      "type": "string",
+      "description": "Keeps separate memories for different monitors. Used only with the option above.",
+      "editor": "textfield",
+      "default": "default"
+    },
+    "maxJobsPerCompany": {
+      "title": "Max jobs per company",
+      "type": "integer",
+      "description": "0 means no limit.",
+      "minimum": 0,
+      "default": 0
+    },
+    "personioLanguage": {
+      "title": "Personio feed language",
+      "type": "string",
+      "description": "Language of the Personio feed, when the company publishes it.",
+      "editor": "select",
+      "enum": ["en", "de", "it", "fr", "es", "nl", "pt"],
+      "enumTitles": ["English", "German", "Italian", "French", "Spanish", "Dutch", "Portuguese"],
+      "default": "en"
+    }
+  },
+  "required": ["companies"]
+}

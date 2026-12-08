@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<workzag-jobs>
+
+<position>
+    <id>2894524</id>
+    <subcompany>teamative Germany GmbH</subcompany>
+    <office>DE - Stuttgart</office>
+    <department>Back Office</department>
+    <name>Ausbildung Kauffrau/-mann für Büromanagement</name>
+    <jobDescriptions></jobDescriptions>
+    <employmentType>trainee</employmentType>
+    <seniority>entry-level</seniority>
+    <schedule>full-time</schedule>
+    <yearsOfExperience>lt-1</yearsOfExperience>
+    <keywords>Ausbildung,Büromanagement</keywords>
+    <occupation>general_other_administrative_clerical</occupation>
+    <occupationCategory>administrative_and_clerical</occupationCategory>
+    <createdAt>2026-11-18T13:11:30+00:00</createdAt>
+    <applyUrl>https://teamative.jobs.personio.de/job/2894524</applyUrl>
+</position><position>
+    <id>2898649</id>
+    <subcompany>teamative Germany GmbH</subcompany>
+    <office>DE - Stuttgart</office>
+    <department>People &amp; Culture</department>
+    <recruitingCategory>Festangestellte</recruitingCategory>
+    <name>HR Specialist People &amp; Culture</name>
+    <jobDescriptions></jobDescriptions>
+    <employmentType>temporary</employmentType>
+    <seniority>experienced</seniority>
+    <schedule>full-time</schedule>
+    <yearsOfExperience>2-5</yearsOfExperience>
+    <keywords>HR,People&amp;Culture,HUman Resources,Personal,PErsonaladministration,People</keywords>
+    <occupation>general_and_other_human_resources</occupation>
+    <occupationCategory>human_resources</occupationCategory>
+    <createdAt>2026-11-20T15:09:10+00:00</createdAt>
+    <salaryInformation>
+        <min>48000.00</min>
+        <max>58000.00</max>
+        <currencySymbol>€</currencySymbol>
+        <currencyCode>EUR</currencyCode>
+        <type>yearly</type>
+    </salaryInformation>
+    <applyUrl>https://teamative.jobs.personio.de/job/2898649</applyUrl>
+</position></workzag-jobs>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:tt="https://teamtailor.com/locations">
+  <channel>
+    <title>Polestar</title>
+    <description>Our job openings</description>
+    <link>https://polestar.teamtailor.com/jobs</link>
+    <item>
+      <title>Commercial Operation &amp; Administrative Intern  | South Korea</title>
+      <description>&lt;p&gt;&lt;span&gt;The opportunity&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;p&gt;&lt;span&gt;We're currently looking for a Commercial Operation Intern. Someone to join our Commercial Operations team to deliver sophisticated operation management skills. Someone with a passion for electric mobility, an </description>
+      <pubDate>Wed, 02 Dec 2026 15:21:18 +0100</pubDate>
+      <link>https://polestar.teamtailor.com/jobs/8831550-commercial-operation-administrative-intern-south-korea</link>
+      <remoteStatus>hybrid</remoteStatus>
+      <guid>2c64d74e-314c-42b1-800e-f164bbf0f771</guid>
+      <company_name>Polestar</company_name>
+      <company_uuid>K5gBpFXnPio</company_uuid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Seoul, South Korea</tt:name>
+          <tt:address/>
+          <tt:zip>100-101</tt:zip>
+          <tt:city>Seoul</tt:city>
+          <tt:country>South Korea</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Global Sales</tt:department>
+      <tt:role/>
+    </item><item>
+      <title>Customer Engagement Advisor | Denmark</title>
+      <description>&lt;p&gt;&lt;strong&gt;The opportunity&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We are currently looking for a Customer Engagement Advisor to join our Danish Customer Engagement Center. This is our Denmark-based Polestar Support team, where we focus on delivering exceptional sales and service experiences to</description>
+      <pubDate>Wed, 25 Nov 2026 16:26:22 +0100</pubDate>
+      <link>https://polestar.teamtailor.com/jobs/8796246-customer-engagement-advisor-denmark</link>
+      <remoteStatus>none</remoteStatus>
+      <guid>0c1b1d22-8988-4ab7-9430-e108ed049e1f</guid>
+      <company_name>Polestar</company_name>
+      <company_uuid>K5gBpFXnPio</company_uuid>
+      <tt:locations>
+        <tt:location>
+          <tt:name>Copenhagen, Denmark</tt:name>
+          <tt:address></tt:address>
+          <tt:zip>1550</tt:zip>
+          <tt:city>Copenhagen</tt:city>
+          <tt:country>Denmark</tt:country>
+        </tt:location>
+      </tt:locations>
+      <tt:department>Customer Experience</tt:department>
+      <tt:role/>
+    </item>
+  </channel>
+</rss>
