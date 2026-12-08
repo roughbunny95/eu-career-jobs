@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Career Site Jobs output",
+  "description": "Jobs are stored in the default dataset, one row per job in the same schema for every platform. The OUTPUT record lists every input company with its status and job count.",
+  "properties": {
+    "jobs": {
+      "type": "string",
+      "title": "Jobs",
+      "description": "One row per open job: platform, company, title, department, location, remote/workplace type, employment type, salary when published, posting date, job and apply URLs and the description as plain text.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Per-company status (ok, failed, skipped) and number of jobs saved.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}
