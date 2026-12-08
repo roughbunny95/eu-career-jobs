@@ -58,3 +58,15 @@ def test_filters_and_monitor(tmp_path):
     assert titles == ["Customer Success Manager", "Full Stack Developer - Lovable & Supabase"]
     assert all(i["descriptionText"] is None for i in items)
     assert all(i["isNew"] is True for i in items)
+
+
+SCHEMA_INPUT = {"companies": ["https://boards.greenhouse.io/gitlab", "https://jobs.lever.co/leverdemo", "https://jobs.ashbyhq.com/ashby", "https://apply.workable.com/hirefellows/", "https://careers.smartrecruiters.com/smartrecruiters", "https://teamative.jobs.personio.de", "https://polestar.teamtailor.com"], "includeDescription": True}
+
+
+def test_items_match_declared_schema(tmp_path):
+    import jsonschema
+    schema = json.loads((Path(__file__).parent.parent / ".actor" / "dataset_schema.json").read_text())["fields"]
+    items, _ = run_actor(tmp_path, SCHEMA_INPUT)
+    assert items
+    for item in items:
+        jsonschema.validate(item, schema)

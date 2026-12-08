@@ -1,22 +1,220 @@
 {
   "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "platform": {
+        "type": "string",
+        "enum": [
+          "personio",
+          "teamtailor",
+          "greenhouse",
+          "lever",
+          "ashby",
+          "workable",
+          "smartrecruiters"
+        ],
+        "description": "Hiring platform the job was read from."
+      },
+      "company": {
+        "type": "string",
+        "description": "Company identifier on the platform (slug or careers host)."
+      },
+      "companyName": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Company name."
+      },
+      "jobId": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Job ID on the platform."
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Job title."
+      },
+      "department": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Department."
+      },
+      "team": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Team."
+      },
+      "location": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Main location as written by the company."
+      },
+      "locations": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "All locations of the job."
+      },
+      "country": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Country, when the platform gives it."
+      },
+      "remote": {
+        "type": [
+          "boolean",
+          "null"
+        ],
+        "description": "True if the platform marks the job as remote."
+      },
+      "workplaceType": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "remote, hybrid or onsite."
+      },
+      "employmentType": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Full-time, part-time, contract, internship..."
+      },
+      "seniority": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Seniority level, when published."
+      },
+      "salaryMin": {
+        "type": [
+          "number",
+          "string",
+          "null"
+        ],
+        "description": "Minimum salary, when published."
+      },
+      "salaryMax": {
+        "type": [
+          "number",
+          "string",
+          "null"
+        ],
+        "description": "Maximum salary, when published."
+      },
+      "salaryCurrency": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Salary currency (ISO code)."
+      },
+      "salaryPeriod": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Salary period (year, month, hour)."
+      },
+      "postedAt": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Publication date, ISO 8601 UTC."
+      },
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Job page URL."
+      },
+      "applyUrl": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Application URL."
+      },
+      "descriptionText": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Full description as plain text, recruiter e-mails and phone numbers removed."
+      }
+    },
+    "required": [
+      "platform",
+      "company",
+      "title",
+      "url"
+    ]
+  },
   "views": {
     "overview": {
       "title": "Jobs",
       "transformation": {
-        "fields": ["companyName", "title", "location", "workplaceType", "employmentType", "postedAt", "platform", "url"]
+        "fields": [
+          "companyName",
+          "title",
+          "location",
+          "workplaceType",
+          "employmentType",
+          "postedAt",
+          "platform",
+          "url"
+        ]
       },
       "display": {
         "component": "table",
         "properties": {
-          "companyName": { "label": "Company" },
-          "title": { "label": "Job title" },
-          "location": { "label": "Location" },
-          "workplaceType": { "label": "Workplace" },
-          "employmentType": { "label": "Type" },
-          "postedAt": { "label": "Posted", "format": "date" },
-          "platform": { "label": "Platform" },
-          "url": { "label": "Link", "format": "link" }
+          "companyName": {
+            "label": "Company"
+          },
+          "title": {
+            "label": "Job title"
+          },
+          "location": {
+            "label": "Location"
+          },
+          "workplaceType": {
+            "label": "Workplace"
+          },
+          "employmentType": {
+            "label": "Type"
+          },
+          "postedAt": {
+            "label": "Posted",
+            "format": "date"
+          },
+          "platform": {
+            "label": "Platform"
+          },
+          "url": {
+            "label": "Link",
+            "format": "link"
+          }
         }
       }
     }
